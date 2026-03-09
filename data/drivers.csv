@@ -1,0 +1,51 @@
+driver_id,driver_name,vehicle_type,join_data,rating,total_deliveries,is_active
+DRV-0001,Arnaude Weiss,car,2025-10-18,3.7,809,True
+DRV-0002,Juliette Muller,bike,2025-03-16,3.8,804,True
+DRV-0003,Émile Caron,car,2026-01-01,4.6,608,True
+DRV-0004,Patrick Fernandez,car,2024-08-10,4.1,80,True
+DRV-0005,Éric Lopez,bike,2024-05-20,3.8,666,True
+DRV-0006,Augustin Leroy,car,2024-04-25,3.8,715,False
+DRV-0007,Marcel de la Rolland,bike,2026-01-27,4.2,334,True
+DRV-0008,Virginie Paris-Tessier,bike,2025-09-14,4.5,398,True
+DRV-0009,Joseph Renaud,bike,2025-05-26,3.8,831,True
+DRV-0010,Océane Le Pruvost,bike,2024-12-15,3.6,149,True
+DRV-0011,Julien Lecomte,scooter,2026-01-01,4.4,876,True
+DRV-0012,Franck Mary,car,2025-12-30,4.2,177,False
+DRV-0013,Robert de la Gérard,bike,2024-08-06,4.3,899,True
+DRV-0014,Guy Bernard,car,2026-01-08,3.8,121,True
+DRV-0015,Léon Guichard,car,2025-12-23,3.8,346,True
+DRV-0016,Nicole Chauveau,bike,2024-07-24,4.8,439,True
+DRV-0017,Anouk Gomes,scooter,2024-05-27,4.5,423,True
+DRV-0018,Emmanuel Alexandre,scooter,2025-09-22,4.0,736,True
+DRV-0019,Renée Dijoux,car,2025-06-18,4.9,713,True
+DRV-0020,Anne-Josette Monnier,car,2024-12-02,4.5,596,True
+DRV-0021,Claudine Gillet-Chevallier,bike,2024-04-29,4.2,326,True
+DRV-0022,Maurice Lacroix,car,2025-10-18,4.0,836,True
+DRV-0023,Véronique-Antoinette Leclerc,bike,2024-04-11,4.7,874,True
+DRV-0024,Bertrand Guillet-Martineau,scooter,2024-11-29,3.9,266,True
+DRV-0025,Jérôme de la Gautier,bike,2025-11-17,4.5,455,False
+DRV-0026,Michel Brunel,bike,2025-04-18,3.9,302,True
+DRV-0027,Hugues Leroy-Maurice,car,2025-04-25,4.4,969,False
+DRV-0028,Claudine Lecoq,scooter,2024-04-04,3.8,191,False
+DRV-0029,Aurélie Mathieu,bike,2026-01-27,4.6,931,True
+DRV-0030,Théophile Blanc,bike,2025-04-24,4.4,861,False
+DRV-0031,Bernard Meunier de la Hernandez,car,2025-06-02,3.6,440,False
+DRV-0032,Maurice Brun,car,2025-04-03,3.9,616,True
+DRV-0033,Noël Salmon,car,2025-09-15,4.6,748,True
+DRV-0034,Jean-Xavier Jean,car,2025-11-03,4.0,350,False
+DRV-0035,Gabriel Da Silva,bike,2024-12-03,4.2,789,True
+DRV-0036,Eugène Munoz,car,2025-09-21,4.6,569,True
+DRV-0037,Margot de Lefebvre,car,2025-06-12,3.9,704,True
+DRV-0038,Margot Rossi,bike,2025-11-10,4.1,215,True
+DRV-0039,Thomas-Théodore Toussaint,car,2025-01-17,4.0,69,True
+DRV-0040,David Bigot,scooter,2025-11-20,4.8,901,True
+DRV-0041,Amélie Bonnin,bike,2025-05-22,3.6,949,True
+DRV-0042,Eugène Fontaine,bike,2025-09-30,4.6,885,True
+DRV-0043,Lucy Gomez de la Letellier,car,2025-02-21,4.6,181,False
+DRV-0044,Joséphine Pasquier,car,2024-04-27,3.7,590,False
+DRV-0045,Anaïs-Virginie Bodin,bike,2025-11-04,4.9,823,True
+DRV-0046,Henriette Hervé,car,2025-11-28,4.0,737,True
+DRV-0047,Renée Bourgeois,scooter,2024-07-01,4.8,512,True
+DRV-0048,Roger Berger Le Lambert,bike,2024-05-04,3.8,396,True
+DRV-0049,René-Philippe Joseph,car,2026-01-02,4.3,652,True
+DRV-0050,Michelle Lenoir,bike,2024-04-15,3.6,696,True
