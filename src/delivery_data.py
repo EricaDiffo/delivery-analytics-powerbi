@@ -31,7 +31,7 @@ for i in range(NB_LIVREURS):
         'driver_id': f'DRV-{i+1:04d}',
         'driver_name': fake.name(),
         'vehicle_type': random.choice(VEHICULES),
-        'join_data': fake.date_between(start_date='-2y', end_date='-1m'),
+        'join_date': fake.date_between(start_date='-2y', end_date='-1m'),
         'rating': round(random.uniform(3.5, 5.0), 1),
         'total_deliveries': random.randint(50, 1000),
         'is_active': random.choice([True,True,True, False]),
@@ -40,7 +40,7 @@ for i in range(NB_LIVREURS):
 
 # Convertir en DataFrame
 df_livreurs = pd.DataFrame(livreurs)
-print(f"{len(df_livreurs)} livreurs générés")
+print("{len(df_livreurs)} livreurs générés")
 
 
 print("\n Génération des commandes ...")
@@ -67,7 +67,7 @@ for i in range(NB_COMMANDES):
     commandes.append(commande)
 
 df_commandes = pd.DataFrame(commandes)
-print(f"{len(df_commandes)} commandes générées")
+print("{len(df_commandes)} commandes générées")
 
 
 print("\n Génération des livraisons ...")
@@ -118,7 +118,7 @@ for i, commande in enumerate(commandes):
     livraisons.append(livraison)
 
 df_livraisons = pd.DataFrame(livraisons)
-print(f"{len(df_livraisons)} livraisons générées")
+print("{len(df_livraisons)} livraisons générées")
 
 
 print("\n Sauvegarde des fichier CSV...")
@@ -135,3 +135,13 @@ print("   ✅ data/deliveries.csv")
 df_livreurs.to_csv('data/drivers.csv', index=False, encoding='utf-8')
 print("   ✅ data/drivers.csv")
 
+# ==================== RÉSUMÉ ====================
+print("\n" + "="*60)
+print("🎉 GÉNÉRATION TERMINÉE !")
+print("="*60)
+print("\n📊 Données générées :")
+print("   • {len(df_commandes)} commandes")
+print("   • {len(df_livraisons)} livraisons")
+print("   • {len(df_livreurs)} livreurs")
+print("\n💰 Montant total : {df_commandes['total_amount'].sum():.2f}€")
+print("📏 Distance totale : {df_livraisons['distance_km'].sum():.1f} km")
